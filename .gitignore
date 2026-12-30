@@ -1,0 +1,13 @@
+# Real, per-server config files - these can end up containing internal
+# hostnames, ports, or credentials, so they should never be committed.
+# washealthcheck.conf.example is the tracked template; copy it to a real
+# *.conf file (washealthcheck.conf for a single JVM, or e.g. server1.conf,
+# server2.conf for multiple JVMs on one box) and it will be ignored
+# automatically. Note this does NOT match washealthcheck.conf.example
+# itself, since that ends in ".example", not ".conf".
+*.conf
+wsadmin_health.properties
+
+# Result logs written by each run (for the --status flag) - these are
+# runtime output, not source, and can contain internal log excerpts.
+last-result-*.log
